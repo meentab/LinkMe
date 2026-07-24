@@ -1,0 +1,6 @@
+{
+  "name": "LinkMe",
+  "description": "LinkedIn AI post generation and automation landing page with beautiful dark/light mode toggle.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
